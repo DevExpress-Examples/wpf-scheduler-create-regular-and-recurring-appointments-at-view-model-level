@@ -13,7 +13,7 @@ This example defines View Model commands that add new regular and recurring appo
 
 > **Note**
 > 
-> Your data source type should implement the [INotifyCollectionChanged](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.inotifypropertychanged?view=net-8.0) interface (for example, [ObservableCollection\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-8.0)). In this case, the **Scheduler Control** receives notifications about its changes. 
+> Your data source type should implement the [INotifyCollectionChanged](https://learn.microsoft.com/dotnet/api/system.collections.specialized.inotifycollectionchanged) interface (for example, [ObservableCollection\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.objectmodel.observablecollection-1?view=net-8.0)). In this case, the **Scheduler Control** receives notifications about its changes. 
 
 ### Create a New Appointment
 
@@ -29,7 +29,7 @@ protected ApptViewModel CreateAppt(string subj, DateTime start, DateTime end, st
         Subject = subj,
         Start = start,                
         End = end,
-        Description = "[add description]"
+        Description = description
     };
     return apptViewModel;
 }

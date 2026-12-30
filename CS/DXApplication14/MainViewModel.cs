@@ -28,7 +28,7 @@ namespace DXApplication14 {
                 Subject = subj,
                 Start = start,                
                 End = end,
-                Description = "[add description]"
+                Description = description
             };
             return apptViewModel;
         }
