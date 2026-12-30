@@ -46,7 +46,7 @@ Namespace DXApplication14
         End Sub
 
         Protected Function CreateAppt(ByVal subj As String, ByVal start As System.DateTime, ByVal [end] As System.DateTime, ByVal description As String) As ApptViewModel
-            Dim apptViewModel As DXApplication14.ApptViewModel = New DXApplication14.ApptViewModel() With {.Subject = subj, .Start = start, .[End] = [end], .Description = "[add description]"}
+            Dim apptViewModel As DXApplication14.ApptViewModel = New DXApplication14.ApptViewModel() With {.Subject = subj, .Start = start, .[End] = [end], .Description = description}
             Return apptViewModel
         End Function
 
